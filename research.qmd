@@ -3,7 +3,7 @@ title: "Research"
 ---
 
 ::: intro
-My research lies at the intersection of work, social and personality psychology, with occasional borrowings from clinical psychology. The overarching question is how work affects health and private life, studied with designs that follow the same people across days, weeks or years. Most of this work is done together with my [research group](team.qmd) and with [colleagues](projects.qmd) in Switzerland and abroad, many of whom have become friends over the years.
+My research lies at the intersection of work, social and personality psychology, with occasional borrowings from clinical psychology. The overarching question is how work affects health and private life, studied with designs that follow the same people across days, weeks or years. This work is done together with my [research group](team.qmd) and with [colleagues](projects.qmd) in Switzerland and abroad, many of whom have become friends over the years.
 :::
 
 ::: {.topic #stress}
