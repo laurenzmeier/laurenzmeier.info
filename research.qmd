@@ -10,7 +10,7 @@ My research lies at the intersection of work, social and personality psychology,
 ### Work stress and recovery
 
 ::: b
-This research covers a broad range of work stressors, from task-related ones such as workload to social ones such as conflict and incivility, and how their effects on well-being and health depend on job characteristics and personality. Our current work focuses on accumulation and sensitization: whether stressors add up over time and whether people become more reactive to them. These processes are examined across different time frames, from days and weeks to months, and for work-related as well as private stressors. We are also interested in reversed effects, that is, how impaired well-being can in turn explain an increase in the work stressors people experience.
+This research covers a broad range of work stressors, from task-related ones such as workload to social ones such as conflict and incivility, and how their effects on well-being and health depend on job characteristics and personality. Our current work focuses on accumulation and sensitization: whether stressors add up over time and whether people become more reactive to them. These processes are examined across different time frames and for work-related as well as private stressors. We are also interested in reversed effects, that is, how impaired well-being can in turn explain an increase in the work stressors people experience.
 
 {{< selected cho2026effort keller2024newday sonnentag2024gain meier2023asymmetry meier2016effect >}}
 :::
