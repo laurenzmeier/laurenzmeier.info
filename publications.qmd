@@ -1,0 +1,9 @@
+---
+title: "Publications"
+---
+
+```{=html}
+<a href="https://scholar.google.com/citations?user=1IPUQYsAAAAJ&amp;hl=en" class="gs" aria-label="Google Scholar profile"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="16.5" r="6" fill="#b5b5b5"/><path d="M12 2 1 9.5l11 7.5 11-7.5z" fill="#5f5f5f"/></svg><span><span class="g">Google</span> <span class="s">Scholar</span></span></a>
+```
+
+{{< publications >}}

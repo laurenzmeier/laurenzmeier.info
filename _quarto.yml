@@ -1,0 +1,28 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+  resources:
+    - CNAME
+    - assets/
+    - images/
+
+website:
+  title: "Laurenz Meier"
+  site-url: "https://laurenzmeier.info"
+  description: "Laurenz Meier, Professor of Work and Organizational Psychology at the University of Zurich."
+
+lang: en
+
+format:
+  html:
+    minimal: true
+    theme: none
+    document-css: false
+    anchor-sections: false
+    section-divs: true
+    link-external-newwindow: true
+    include-in-header: _partials/head.html
+    include-before-body: _partials/before.html
+    include-after-body: _partials/after.html

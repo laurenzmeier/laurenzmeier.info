@@ -1,0 +1,44 @@
+---
+pagetitle: "Laurenz Meier"
+---
+
+::: {.hero .home}
+
+::: portrait
+![](images/portrait.jpg){fig-alt="Portrait of Laurenz Meier"}
+:::
+
+::: claim
+How work shapes stress, recovery and life outside the job.
+:::
+
+::: lead
+Laurenz Meier is Professor of Work and Organizational Psychology at the University of Zurich. His research looks at work stress, recovery and the balance between work and private life, and at how remote work and AI change them. Most studies follow people over days, weeks or years.
+:::
+
+:::
+
+## Research
+
+::: {.ix .nn}
+- [Work stress and recovery](research.qmd#stress)
+- [Work and private life](research.qmd#family)
+- [Remote work and AI](research.qmd#remote)
+- [Methods](research.qmd#methods)
+:::
+
+## Recent publications
+
+{{< publications latest=true >}}
+
+[All {{< pubcount >}} publications](publications.qmd){.k}
+
+## Current projects
+
+::: ix
+- [[2022]{.k} [The New Normal]{} [Principal investigator]{.k .r}](projects.qmd#new-normal)
+- [[2026]{.k} [AI & People at Work]{} [Principal investigator]{.k .r}](projects.qmd#ai)
+- [[2025]{.k} [Swiss Human-Relations Barometer]{} [Principal investigator]{.k .r}](projects.qmd#hr-barometer)
+- [[2025]{.k} [Time lags between work and mental health]{} [Project partner]{.k .r}](projects.qmd#time-lags)
+- [[2026]{.k} [Workplace fear of missing out]{} [Project partner]{.k .r}](projects.qmd#fomo)
+:::

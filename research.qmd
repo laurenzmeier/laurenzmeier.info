@@ -1,0 +1,47 @@
+---
+title: "Research"
+---
+
+::: intro
+My research lies at the intersection of work, social and personality psychology, with occasional borrowings from clinical psychology. The overarching question is how work affects health and private life, studied with designs that follow the same people across days, weeks or years. Most of this work is done together with my [research group](team.qmd) and with [colleagues](projects.qmd) in Switzerland and abroad, many of whom have become friends over the years.
+:::
+
+::: {.topic #stress}
+### Work stress and recovery
+
+::: b
+This research covers a broad range of work stressors, from task-related ones such as workload to social ones such as conflict and incivility, and how their effects on well-being and health depend on job characteristics and personality. Our current work focuses on accumulation and sensitization: whether stressors add up over time and whether people become more reactive to them. These processes are examined across different time frames, from days and weeks to months, and for work-related as well as private stressors. We are also interested in reversed effects, that is, how impaired well-being can in turn explain an increase in the work stressors people experience.
+
+{{< selected cho2026effort keller2024newday sonnentag2024gain meier2023asymmetry meier2016effect >}}
+:::
+:::
+
+::: {.topic #family}
+### Work and private life
+
+::: b
+Work and private life are closely intertwined, and influences run in both directions. One line of work examines how work stressors spill over into the private sphere, for example whether people who are stressed at work provide less support to their partners or even engage in dysfunctional behavior such as partner social undermining. Another focus is boundary management, that is, the strategies people use to separate or integrate work and private life, and how these strategies unfold over time. Meta-analytic work complements this by examining how conflict between work and private life relates to well-being, and vice versa.
+
+{{< selected cho2025toward allen2014work meier2019work nohe2015chicken amstad2011meta >}}
+:::
+:::
+
+::: {.topic #remote}
+### Remote work and AI
+
+::: b
+The core topics of work stress and the balance between work and private life are also studied in the changing world of work, taking into account the spread of remote work and, more recently, the integration of AI into everyday work. Several projects are currently under way. An intervention study examines how often employees work from home and how this affects collaboration within teams. Another project investigates how the use of AI shapes the way people experience their work activities. As this line of research is still taking shape, publications will follow.
+
+[Current projects](projects.qmd){.k}
+:::
+:::
+
+::: {.topic #methods}
+### Methods
+
+::: b
+A common thread across these topics is an interest in temporal processes: how experiences at work unfold, accumulate and change over time. Most studies therefore rely on daily diary, experience sampling or longitudinal designs with repeated measurements over short and long time spans. Beyond individual studies, there is a broader interest in research methods for occupational health psychology, from modeling change with structural equation and multilevel models to interpreting cross-lagged effects and effect sizes.
+
+{{< selected orth2024effect spector2014methodologies sonnentag2024gain reis2026research meier2023asymmetry >}}
+:::
+:::

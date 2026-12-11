@@ -1,0 +1,63 @@
+---
+title: "Team"
+---
+
+::: team
+
+::: member
+[![](images/team/vonrooy.jpg){fig-alt="Nathalie von Rooy"}](https://www.psychologie.uzh.ch/de/bereiche/sob/wopsy/Team/Nathalie-von-Rooy.html)
+
+[Nathalie von Rooy](https://www.psychologie.uzh.ch/de/bereiche/sob/wopsy/Team/Nathalie-von-Rooy.html){.name}\
+[Postdoc]{.k}
+:::
+
+::: member
+[![](images/team/bayon.jpg){fig-alt="Johanna Bayón"}](https://www.psychologie.uzh.ch/de/bereiche/sob/wopsy/Team/Johanna-Bayon.html)
+
+[Johanna Bayón](https://www.psychologie.uzh.ch/de/bereiche/sob/wopsy/Team/Johanna-Bayon.html){.name}\
+[Postdoc]{.k}
+:::
+
+::: member
+[![](images/team/tusl.jpg){fig-alt="Martin Tušl"}](https://www.psychologie.uzh.ch/de/bereiche/sob/wopsy/Team/Martin-Tu%C5%A1l.html)
+
+[Martin Tušl](https://www.psychologie.uzh.ch/de/bereiche/sob/wopsy/Team/Martin-Tu%C5%A1l.html){.name}\
+[Postdoc]{.k}
+:::
+
+::: member
+[![](images/team/kellenter.jpg){fig-alt="Anne Kellenter"}](https://www.psychologie.uzh.ch/de/bereiche/sob/wopsy/Team/Anne-Kellenter.html)
+
+[Anne Kellenter](https://www.psychologie.uzh.ch/de/bereiche/sob/wopsy/Team/Anne-Kellenter.html){.name}\
+[PhD student]{.k}
+:::
+
+::: member
+[![](images/team/kabrel.jpg){fig-alt="Nick Kabrel"}](https://www.psychologie.uzh.ch/de/bereiche/sob/wopsy/Team/Nick-Kabrel.html)
+
+[Nick Kabrel](https://www.psychologie.uzh.ch/de/bereiche/sob/wopsy/Team/Nick-Kabrel.html){.name}\
+[PhD student]{.k}
+:::
+
+::: member
+[![](images/team/depraz.jpg){fig-alt="Salomé Dépraz"}](https://www.psychologie.uzh.ch/de/bereiche/sob/wopsy/Team/Salom%C3%A9-D%C3%A9praz.html)
+
+[Salomé Dépraz](https://www.psychologie.uzh.ch/de/bereiche/sob/wopsy/Team/Salom%C3%A9-D%C3%A9praz.html){.name}\
+[PhD student]{.k}
+:::
+
+::: member
+[![](images/team/huber.jpg){fig-alt="Fabrice Huber"}](https://www.psychologie.uzh.ch/de/bereiche/sob/wopsy/Team/Fabrice-Huber.html)
+
+[Fabrice Huber](https://www.psychologie.uzh.ch/de/bereiche/sob/wopsy/Team/Fabrice-Huber.html){.name}\
+[PhD student]{.k}
+:::
+
+::: member
+[[]{.ph}](https://www.psychologie.uzh.ch/de/bereiche/sob/wopsy/Team/Thomas-Walker.html)
+
+[Thomas Walker](https://www.psychologie.uzh.ch/de/bereiche/sob/wopsy/Team/Thomas-Walker.html){.name}\
+[PhD student]{.k}
+:::
+
+:::

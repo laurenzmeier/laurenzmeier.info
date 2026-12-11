@@ -1,0 +1,36 @@
+---
+title: "About"
+---
+
+::: alist
+Position
+: [Professor of Work and Organizational Psychology at the University of Zurich](https://www.psychology.uzh.ch/en/areas/sob/wopsy.html)
+
+PhD
+: Work and organizational psychology, University of Bern, 2008
+
+Before Zurich
+: University of Basel\
+  University of South Florida, Tampa\
+  University of Fribourg\
+  University of Neuchâtel
+
+Editorial boards
+: Journal of Applied Psychology\
+  Journal of Occupational Health Psychology\
+  Journal of Occupational and Organizational Psychology\
+  Journal of Business and Psychology
+
+Likes
+: Road and gravel cycling, long summer days, Asian food
+:::
+
+## Contact
+
+laurenz.meier@psychologie.uzh.ch\
+University of Zurich, Institute of Psychology\
+Binzmühlestrasse 14, 8050 Zürich
+
+::: uline
+[[CV](https://docs.google.com/document/d/1emMvx3ZyM9x-LtqGkRe4ft4OCAHudtt1PTNNKAVQa2Y/edit?usp=sharing) · [ORCID](https://orcid.org/0000-0002-5675-1562) · [Google Scholar](https://scholar.google.com/citations?user=1IPUQYsAAAAJ&hl=en) · [LinkedIn](https://www.linkedin.com/in/meierlaurenz)]{.k}
+:::

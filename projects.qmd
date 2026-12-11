@@ -1,0 +1,126 @@
+---
+title: "Current projects"
+---
+
+::: {.topic .proj #new-normal}
+### The New Normal - How to Design and Implement New Work Arrangements That Are Fair and Satisfy Employees' Needs
+
+::: b
+Since the pandemic, organizations face the challenge of designing remote work policies that fit both their business goals and their employees' needs. Using representative, longitudinal and diary data, the project examines how the perceived fairness of such policies and the satisfaction of basic needs relate to work attitudes, performance and well-being, and develops and tests an intervention that supports organizations in implementing new work arrangements.
+
+::: facts
+Funding
+: SNSF, NRP 80
+
+Role
+: Principal investigator
+
+Duration
+: 2022 to 2027
+
+With
+: [Michaela Knecht](https://www.fhnw.ch/de/personen/michaela-knecht)
+:::
+:::
+:::
+
+::: {.topic .proj #ai}
+### AI & People at Work
+
+::: b
+A long-term monitor of the Swiss workforce that tracks how the integration of AI into everyday work changes the way employees experience their work activities, their well-being and their collaboration with others. It also examines how organizations and leaders can introduce AI in ways that support rather than strain employees.
+
+::: facts
+Funding
+: UZH.ai
+
+Role
+: Principal investigator
+
+Duration
+: 2026 to 2028
+
+With
+: Several colleagues at UZH
+:::
+:::
+:::
+
+::: {.topic .proj #hr-barometer}
+### Schweizer Human-Relations-Barometer
+
+::: b
+Since 2006, the Swiss HR Barometer has provided independent, representative data on employment relationships in the Swiss labor market. Building on the concept of the psychological contract, it examines how working conditions, HR practices and mutual expectations between employers and employees relate to well-being, career orientation and turnover intentions.
+
+::: facts
+Funding
+: SNSF, Research Infrastructure
+
+Role
+: Principal investigator
+
+Duration
+: 2025 to 2028
+
+With
+: [Anja Feierabend](https://www.unilu.ch/en/faculties/faculty-of-economics-and-management/institutes-and-research-centres/center-for-human-resource-management/staff/dr-anja-feierabend)
+:::
+:::
+:::
+
+::: {.topic .proj #time-lags}
+### Scrutinizing time lags between psychosocial (risk) factors at work and mental health: a data-driven intensive longitudinal approach
+
+::: b
+Little is known about how long it takes for psychosocial factors at work to affect mental health, and how long these effects last. Two intensive longitudinal studies, covering time spans from hours to months, use continuous-time structural equation modeling to identify the optimal time lags in both directions.
+
+::: facts
+Funding
+: SNSF, Project Funding
+
+Role
+: Project partner
+
+Duration
+: 2025 to 2028
+
+With
+: [Andreas Krause](https://www.fhnw.ch/de/personen/andreas-krause)
+:::
+:::
+:::
+
+::: {.topic .proj #fomo}
+### Working in Fear of Missing Out (FOMO) in the Digital Age: An Ambulatory Assessment of the Links Between Workplace FOMO and Wellbeing- and Health-related Physiological, Experiential and Behavioral Measures
+
+::: b
+Workplace fear of missing out describes the worry of missing work-related opportunities for information and connection, a phenomenon fueled by digital tools and an always-on work culture. An ambulatory assessment study combining daily diaries, saliva samples and actigraphy examines how workplace FOMO relates to physiological stress markers, sleep, somatic complaints and mood.
+
+::: facts
+Funding
+: SNSF, Project Funding
+
+Role
+: Project partner
+
+Duration
+: 2026 to 2030
+
+With
+: [Patrick Gomez](https://applicationspub.unil.ch/interpub/noauth/php/Un/UnPers.php?PerNum=1064080&LanCode=8)
+:::
+:::
+:::
+
+## People I currently enjoy working with
+
+::: people
+- [Michaela Knecht](https://www.fhnw.ch/de/personen/michaela-knecht) [FHNW, Olten]{.k}
+- [Anita Keller](https://www.rug.nl/staff/a.c.keller/) [University of Groningen]{.k}
+- [Eunae Cho](https://ba.nccu.edu.tw/en/faculty/Eunae-Cho-82785440) [National Chengchi University, Taipei]{.k}
+- [Dorota Reis](https://www.uni-saarland.de/fakultaet-hw/asm/team/reis.html) [Saarland University]{.k}
+- [Anne Casper](https://ewi-psy.fu-berlin.de/en/psychologie/arbeitsbereiche/arbeits_organisationspsychologie/team/Head/casper_a/index.html) [Freie Universität Berlin]{.k}
+- [Andreas Krause](https://www.fhnw.ch/de/personen/andreas-krause) [FHNW, Olten]{.k}
+- [Patrick Gomez](https://applicationspub.unil.ch/interpub/noauth/php/Un/UnPers.php?PerNum=1064080&LanCode=8) [Unisanté, University of Lausanne]{.k}
+- [Anja Feierabend](https://www.unilu.ch/en/faculties/faculty-of-economics-and-management/institutes-and-research-centres/center-for-human-resource-management/staff/dr-anja-feierabend) [University of Lucerne]{.k}
+:::
