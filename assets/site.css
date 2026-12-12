@@ -142,3 +142,4 @@ main > *:last-child{margin-bottom:64px}
 .acc-body .pub{padding:6px 0;border:0}
 .acc-body a{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
 .acc-body a.jl{text-decoration-color:var(--hair)}
+.aff a:hover{color:var(--ink)}
