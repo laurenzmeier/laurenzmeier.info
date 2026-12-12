@@ -10,7 +10,8 @@ Jede Änderung auf dem Branch `main` wird automatisch neu gebaut und veröffentl
 | `index.qmd` | Startseite (Claim, Kurztext, Listen) |
 | `research.qmd` | Research-Seite (Intro und Reihenfolge der Themen) |
 | `_research/*.md` | Text und Selected publications je Thema; erscheint auf der Research-Seite **und** aufklappbar auf der Startseite |
-| `projects.qmd` | Current projects und Kooperationen |
+| `projects.qmd` | Projects-Seite (Titel der Projekte, Kooperationen) |
+| `_projects/*.md` | Beschreibung und Fakten je Projekt; erscheint auf der Projects-Seite **und** aufklappbar auf der Startseite |
 | `publications.qmd` | Publikationsliste (wird aus `publications.bib` erzeugt) |
 | `team.qmd` | Team mit Fotos (`images/team/`) |
 | `about.qmd` | About und Kontakt |

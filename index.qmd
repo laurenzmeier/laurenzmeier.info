@@ -71,10 +71,55 @@ Laurenz Meier is Professor of Work and Organizational Psychology at the Universi
 
 ## Current projects
 
-::: ix
-- [[2022]{.k} [The New Normal]{} [Principal investigator]{.k .r}](projects.qmd#new-normal)
-- [[2026]{.k} [AI & People at Work]{} [Principal investigator]{.k .r}](projects.qmd#ai)
-- [[2025]{.k} [Swiss Human-Relations Barometer]{} [Principal investigator]{.k .r}](projects.qmd#hr-barometer)
-- [[2025]{.k} [Time lags between work and mental health]{} [Project partner]{.k .r}](projects.qmd#time-lags)
-- [[2026]{.k} [Workplace fear of missing out]{} [Project partner]{.k .r}](projects.qmd#fomo)
+::: {.acc .proj}
+```{=html}
+<details id="p-new-normal"><summary><span class="k">2022</span><span>The New Normal</span><span class="k r">Principal investigator</span></summary><div class="acc-body">
+```
+
+{{< include _projects/new-normal.md >}}
+
+```{=html}
+</div></details>
+```
+
+```{=html}
+<details id="p-ai"><summary><span class="k">2026</span><span>AI &amp; People at Work</span><span class="k r">Principal investigator</span></summary><div class="acc-body">
+```
+
+{{< include _projects/ai.md >}}
+
+```{=html}
+</div></details>
+```
+
+```{=html}
+<details id="p-hr-barometer"><summary><span class="k">2025</span><span>Swiss Human-Relations Barometer</span><span class="k r">Principal investigator</span></summary><div class="acc-body">
+```
+
+{{< include _projects/hr-barometer.md >}}
+
+```{=html}
+</div></details>
+```
+
+```{=html}
+<details id="p-time-lags"><summary><span class="k">2025</span><span>Time lags between work and mental health</span><span class="k r">Project partner</span></summary><div class="acc-body">
+```
+
+{{< include _projects/time-lags.md >}}
+
+```{=html}
+</div></details>
+```
+
+```{=html}
+<details id="p-fomo"><summary><span class="k">2026</span><span>Workplace fear of missing out</span><span class="k r">Project partner</span></summary><div class="acc-body">
+```
+
+{{< include _projects/fomo.md >}}
+
+```{=html}
+</div></details>
+```
+
 :::

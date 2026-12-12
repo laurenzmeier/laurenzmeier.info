@@ -141,3 +141,6 @@ main > *:last-child{margin-bottom:64px}
 .acc-body a{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
 .acc-body a.jl{text-decoration-color:var(--hair)}
 .aff a:hover{color:var(--ink)}
+.acc.proj summary{display:grid;grid-template-columns:52px minmax(0,1fr) minmax(0,240px);gap:4px 16px}
+.acc.proj .acc-body{padding-left:68px}
+@media(max-width:600px){.acc.proj summary{grid-template-columns:40px minmax(0,1fr)}.acc.proj .r{grid-column:2}.acc.proj .acc-body{padding-left:0}}
