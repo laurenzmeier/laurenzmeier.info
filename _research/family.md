@@ -1,0 +1,3 @@
+Work and private life are closely intertwined, and influences run in both directions. One line of work examines how work stressors spill over into the private sphere, for example whether people who are stressed at work provide less support to their partners or even engage in dysfunctional behavior such as partner social undermining. Another focus is boundary management, that is, the strategies people use to separate or integrate work and private life, and how these strategies unfold over time. Meta-analytic work complements this by examining how conflict between work and private life relates to well-being, and vice versa.
+
+{{< selected cho2025toward allen2014work meier2019work nohe2015chicken amstad2011meta >}}

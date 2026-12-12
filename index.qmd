@@ -20,11 +20,47 @@ Laurenz Meier is Professor of Work and Organizational Psychology at the Universi
 
 ## Research
 
-::: {.ix .nn}
-- [Work stress and recovery](research.qmd#stress)
-- [Work and private life](research.qmd#family)
-- [Remote work and AI](research.qmd#remote)
-- [Methods](research.qmd#methods)
+::: acc
+```{=html}
+<details id="stress"><summary>Work stress and recovery</summary><div class="acc-body">
+```
+
+{{< include _research/stress.md >}}
+
+```{=html}
+</div></details>
+```
+
+```{=html}
+<details id="family"><summary>Work and private life</summary><div class="acc-body">
+```
+
+{{< include _research/family.md >}}
+
+```{=html}
+</div></details>
+```
+
+```{=html}
+<details id="remote"><summary>Remote work and AI</summary><div class="acc-body">
+```
+
+{{< include _research/remote.md >}}
+
+```{=html}
+</div></details>
+```
+
+```{=html}
+<details id="methods"><summary>Methods</summary><div class="acc-body">
+```
+
+{{< include _research/methods.md >}}
+
+```{=html}
+</div></details>
+```
+
 :::
 
 ## Recent publications

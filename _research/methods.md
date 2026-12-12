@@ -1,0 +1,3 @@
+A common thread across these topics is an interest in temporal processes: how experiences at work unfold, accumulate and change over time. Most studies therefore rely on daily diary, experience sampling or longitudinal designs with repeated measurements over short and long time spans. Beyond individual studies, there is a broader interest in research methods for occupational health psychology, from modeling change with structural equation and multilevel models to interpreting cross-lagged effects and effect sizes.
+
+{{< selected reis2026research orth2024effect sonnentag2024gain meier2023asymmetry spector2014methodologies >}}

@@ -8,7 +8,8 @@ Jede Änderung auf dem Branch `main` wird automatisch neu gebaut und veröffentl
 | Datei | Inhalt |
 |---|---|
 | `index.qmd` | Startseite (Claim, Kurztext, Listen) |
-| `research.qmd` | Research-Themen mit Selected publications |
+| `research.qmd` | Research-Seite (Intro und Reihenfolge der Themen) |
+| `_research/*.md` | Text und Selected publications je Thema; erscheint auf der Research-Seite **und** aufklappbar auf der Startseite |
 | `projects.qmd` | Current projects und Kooperationen |
 | `publications.qmd` | Publikationsliste (wird aus `publications.bib` erzeugt) |
 | `team.qmd` | Team mit Fotos (`images/team/`) |
@@ -43,7 +44,7 @@ Alle Publikationen stehen in `publications.bib`. Eine neue Publikation einfach a
 - Koautoren werden automatisch als "with A. Muster and ..." gesetzt; "L. L. Meier" wird dabei weggelassen. Deshalb Deinen Namen immer als `Meier, L. L.` schreiben.
 - Die Startseite zeigt automatisch alle Publikationen des neuesten Jahres.
 
-**Selected publications** auf der Research-Seite werden über den Schlüssel (die erste Zeile im BibTeX-Eintrag, z.B. `cho2026effort`) ausgewählt:
+**Selected publications** (in `_research/*.md`) werden über den Schlüssel (die erste Zeile im BibTeX-Eintrag, z.B. `cho2026effort`) ausgewählt:
 
 ```
 {{< selected cho2026effort keller2024newday sonnentag2024gain >}}
