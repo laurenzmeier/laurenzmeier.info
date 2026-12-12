@@ -132,10 +132,8 @@ main > *:last-child{margin-bottom:64px}
 /* home: research topics open in place */
 .acc{border-top:1px solid var(--hair)}
 .acc details{border-bottom:1px solid var(--hair)}
-.acc summary{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;padding:8px 0;cursor:pointer;list-style:none}
+.acc summary{display:block;padding:8px 0;cursor:pointer;list-style:none}
 .acc summary::-webkit-details-marker{display:none}
-.acc summary::after{content:"+";color:var(--mute)}
-.acc details[open] > summary::after{content:"\2212"}
 .acc summary:hover{background:var(--hover)}
 .acc-body{padding:4px 0 22px}
 .acc-body .sel{margin-top:14px}
