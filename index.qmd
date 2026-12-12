@@ -5,7 +5,7 @@ pagetitle: "Laurenz Meier"
 ::: {.hero .home}
 
 ::: portrait
-![](images/portrait-c70.jpg){fig-alt="Portrait of Laurenz Meier"}
+![](images/portrait-c70b.jpg){fig-alt="Portrait of Laurenz Meier"}
 :::
 
 ::: claim
