@@ -48,7 +48,7 @@ main section.level2 > h2{margin-bottom:14px}
 .hero.home{display:grid;grid-template-columns:160px minmax(0,1fr);grid-template-rows:1fr auto auto;gap:0 40px;align-items:start;margin-bottom:72px}
 .hero.home .portrait{grid-column:1;grid-row:1/4}
 .hero.home .portrait p{margin:0}
-.hero.home .portrait img{display:block;width:160px;aspect-ratio:4/5;object-fit:cover;filter:grayscale(1)}
+.hero.home .portrait img{display:block;width:160px;aspect-ratio:4/5;object-fit:cover}
 .hero.home .claim{grid-column:2;grid-row:2;margin-bottom:10px}
 .hero.home .lead{grid-column:2;grid-row:3;margin-bottom:-5px}
 .claim,.claim p{font-family:"Source Sans 3","Source Sans Pro",sans-serif;font-size:20px;line-height:1.3;font-weight:600;letter-spacing:-.005em}
