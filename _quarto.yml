@@ -22,7 +22,6 @@ format:
     document-css: false
     anchor-sections: false
     section-divs: true
-    link-external-newwindow: true
     include-in-header: _partials/head.html
     include-before-body: _partials/before.html
     include-after-body: _partials/after.html
