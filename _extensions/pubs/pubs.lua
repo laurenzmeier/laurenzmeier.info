@@ -6,6 +6,7 @@
 --   {{< publications latest=true >}}  only the most recent year
 --   {{< pubcount >}}                  number of entries
 --   {{< selected key1 key2 ... >}}    "Selected publications" with the given entries
+--   {{< selected key1 title="..." >}} same, with another heading
 --   {{< pub key >}}                   one entry
 
 local stringify = pandoc.utils.stringify
@@ -119,8 +120,10 @@ return {
   end,
   ["pubcount"] = function() return pandoc.Str(tostring(#load().list)) end,
   ["pub"] = function(args) return raw(get(stringify(args[1]))) end,
-  ["selected"] = function(args)
-    local out = { '<p class="k sel">Selected publications</p>' }
+  ["selected"] = function(args, kwargs)
+    local title = stringify(kwargs["title"] or "")
+    if title == "" then title = "Selected publications" end
+    local out = { '<p class="k sel">' .. esc(title) .. '</p>' }
     for _, a in ipairs(args) do table.insert(out, get(stringify(a))) end
     return raw(table.concat(out))
   end,
