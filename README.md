@@ -51,6 +51,8 @@ Alle Publikationen stehen in `publications.bib`. Eine neue Publikation einfach a
 {{< selected cho2026effort keller2024newday sonnentag2024gain >}}
 ```
 
+Eine andere Überschrift als "Selected publications" geht mit `title="..."` am Ende, z.B. `{{< selected kellenter2026fair title="First publication" >}}`.
+
 ## Team ändern
 
 Foto (Hochformat 4:5, etwa 480 × 600 px) nach `images/team/` hochladen und in `team.qmd` einen Block nach dem Muster der bestehenden ergänzen. Für Personen ohne Foto gibt es den grauen Platzhalter `[[]{.ph}](link)`.
